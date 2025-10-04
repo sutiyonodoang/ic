@@ -1,0 +1,11 @@
+# Simple HTTP server configuration for development
+# For production, use proper web server like Apache or Nginx
+
+:8000 {
+    root * public
+    file_server
+    php_fastcgi localhost:9000
+    
+    # Handle clean URLs
+    try_files {path} {path}/ /index.php?{query}
+}
