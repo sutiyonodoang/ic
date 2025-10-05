@@ -6,6 +6,7 @@ composer.lock
 .env
 .env.local
 .env.production
+config.php
 
 # IDE files
 .vscode/
@@ -41,4 +42,8 @@ node_modules/
 *.phar
 
 # Local development
-.htaccess
+.htaccess.local
+
+# Deployment artifacts
+deploy-*.zip
+backup_*/
